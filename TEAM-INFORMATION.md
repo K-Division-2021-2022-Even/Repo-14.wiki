@@ -1,7 +1,7 @@
 ##TEAM INFORMATION
 
 |SNO|STUDENT NAME|USN         |ROLL NO|
-|---|-----------|------------|--------|
+|---|----------- |------------|-------|
 |1  |YASHASVI S K|01FE21BCS166|1117   |
 |2  |RISHI R H   |01FE21BCS304|1135   |
 |3  |G SHIRISHA  |01FE21BCS157|1108   |
