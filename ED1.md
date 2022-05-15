@@ -36,3 +36,20 @@
 |4| Machine should be portable|
 |5| Machine should be easy to handle|
 |6| Machine should get direct power supply|
+
+Problem definition version 1.1 :
+
+	Design a automatic stationary dispensing machine which uses direct power supply, that is easy to handle and aesthetically pleasing,it should have light weight and should be portable.
+
+## 1.3 Identify Constraints
+
+|sl.no |Constraints|
+|----|----|
+|1|Cost of the machine should be within RS-4000	|
+|2| Dimension should be within 2ft*2ft |
+|3| Machine should work 24 hours |
+|4| Each chamber should hold atleast 10 items |	
+|5| Each chamber contain pen or pencil,sharpner,Rubber |
+|6|It should dispense one item at a time |
+|7|Machine has to be completed within 3 months |
+|8| Machine should contain 3 chambers |	
