@@ -37,7 +37,7 @@
 |5| Machine should be easy to handle|
 |6| Machine should get direct power supply|
 
-Problem definition version 1.1 :
+## Problem definition version 1.1 :
 
 	Design a automatic stationary dispensing machine which uses direct power supply, that is easy to handle and aesthetically pleasing,it should have light weight and should be portable.
 
