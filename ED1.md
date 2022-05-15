@@ -67,4 +67,5 @@
 |3|Indicate the process has been completed completed|
 
 ## problem definition version 1.3 :- 
-				
+
+	Design a automatic stationary dispensing machine which uses direct power supply, that is easy to handle and aesthetically pleasing ,it should have light weight and should be portable. Its dimension should be 2ft*2ft which has three chambers each holds atleast 10 items which consists pen/pencil, sharpner and rubber and delivers one item at a  time, it should be delivered within 3 months.It should dispense required items and should remind after dispensing, it should sharp the pencil.								
