@@ -25,3 +25,14 @@
 |17|what is the time limit to deliver the model? | Within 3 months |constraint |
 |18|should we use battery or direct power supply? | Direct power supply |Objective |
 |19|How many chambers do you need? | Three |constraint |
+
+## 1.2 Identifying Client's Objectives 
+
+|sl.no| Objectives |
+|----|----|
+|1| Machine should be automatic |
+|2| Machine should be aesthetically pleasing |
+|3| Machine should be light weight |
+|4| Machine should be portable|
+|5| Machine should be easy to handle|
+|6| Machine should get direct power supply|
